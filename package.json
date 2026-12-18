@@ -1,0 +1,28 @@
+{
+  "name": "crm-amocrm-clone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CRM application like amoCRM with Turso database, ready for Vercel",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "db:init": "node scripts/init-db.mjs",
+    "db:migrate": "node scripts/init-db.mjs"
+  },
+  "dependencies": {
+    "next": "14.2.16",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "@libsql/client": "0.14.0"
+  },
+  "devDependencies": {
+    "@types/node": "20.14.0",
+    "@types/react": "18.3.3",
+    "@types/react-dom": "18.3.0",
+    "typescript": "5.5.4",
+    "eslint": "8.57.0",
+    "eslint-config-next": "14.2.16"
+  }
+}
